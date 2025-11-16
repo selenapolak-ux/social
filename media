@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poradnik Social Media dla Początkujących HInflu</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f8f8f8; }
+        header { background:#343a40; color:white; padding:30px; text-align:center; }
+        nav { background:#ffffff; padding:15px; display:flex; gap:20px; justify-content:center; border-bottom:1px solid #ddd; }
+        nav a { text-decoration:none; color:#333; font-weight:bold; }
+        nav a:hover { color:#007bff; }
+        section { padding:40px; max-width:900px; margin:auto; }
+        h2 { color:#333; }
+        .box { background:white; padding:25px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.05); margin-bottom:40px; }
+        footer { text-align:center; padding:20px; background:#343a40; color:white; margin-top:50px; }
+        .placeholder-img {
+            width:100%; height:180px; background:#ccc;
+            border-radius:10px; margin-bottom:15px;
+            display:flex; align-items:center; justify-content:center;
+            color:#555; font-size:18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Poradnik Social Media dla Początkujących HInflu</h1>
+        <p>Jak zacząć publikować na Instagramie, TikToku i innych platformach?</p>
+    </header>
+
+    <nav>
+        <a href="#instagram">Instagram</a>
+        <a href="#tiktok">TikTok</a>
+        <a href="#youtube">YouTube</a>
+        <a href="#strategie">Strategie publikacji</a>
+        <a href="#refleksja">Refleksja autora</a>
+    </nav>
+
+    <section id="instagram" class="box">
+        <img src="sandbox:/mnt/data/social_graphics/instagram.png" alt="Instagram banner" style="width:100%;height:auto;border-radius:10px;margin-bottom:15px;">
+        <h2>Instagram – jak zacząć?</h2>
+        <p><strong>1. Ustal tematykę profilu.</strong> Spójność to klucz – wybierz niszę i trzymaj się jej.</p>
+        <p><strong>2. Publikuj regularnie.</strong> Najlepiej 3–5 razy w tygodniu. Wykorzystuj Reelsy – Instagram je mocno promuje.</p>
+        <p><strong>3. Dbaj o estetykę.</strong> Instagram to platforma wizualna – kolory, styl i jakość zdjęć mają znaczenie.</p>
+        <p><strong>4. Używaj hashtagów.</strong> 5–10 trafnych hashtagów zwiększa zasięgi.</p>
+        <p><strong>5. Angażuj się.</strong> Odpisuj na komentarze, reaguj na Stories obserwujących.</p>
+    </section>
+
+    <section id="tiktok" class="box">
+        <img src="sandbox:/mnt/data/social_graphics/tiktok.png" alt="TikTok banner" style="width:100%;height:auto;border-radius:10px;margin-bottom:15px;">
+        <h2>TikTok – szybki wzrost i kreatywność</h2>
+        <p><strong>1. Krótkie, dynamiczne filmy.</strong> TikTok nagradza tempo i kreatywność.</p>
+        <p><strong>2. Trendy to potęga.</strong> Muzyka, wyzwania, filtry – korzystaj z nich.</p>
+        <p><strong>3. Pierwsze 2 sekundy są najważniejsze.</strong> To one decydują, czy widz zostanie.</p>
+        <p><strong>4. Publikuj często.</strong> Nawet codziennie – TikTok lubi aktywnych twórców.</p>
+    </section>
+
+    <section id="youtube" class="box">
+        <img src="sandbox:/mnt/data/social_graphics/youtube.png" alt="YouTube banner" style="width:100%;height:auto;border-radius:10px;margin-bottom:15px;">
+        <h2>YouTube – długa forma treści</h2>
+        <p><strong>1. Plan i scenariusz.</strong> Nawet prosty plan poprawi jakość materiałów.</p>
+        <p><strong>2. Miniatury są kluczowe.</strong> Przyciągają uwagę i decydują o kliknięciu.</p>
+        <p><strong>3. Jakość dźwięku > jakość obrazu.</strong> Widzowie wybaczają słabszy obraz, ale nie wybaczają słabego dźwięku.</p>
+    </section>
+
+    <section id="strategie" class="box">
+        <h2>Strategie publikacji</h2>
+        <p><strong>1. Konsystencja.</strong> Publikuj w stałych porach.</p>
+        <p><strong>2. Analizuj statystyki.</strong> Sprawdzaj, co działa najlepiej.</p>
+        <p><strong>3. Twórz serię treści.</strong> Seriale tematyczne budują przywiązanie odbiorców.</p>
+    </section>
+
+    <section id="refleksja" class="box">
+        <h2>Refleksja autora</h2>
+        <p>Strona została wykonana w ramach projektu edukacyjnego. Stworzyłem poradnik dla początkujących twórców social media, aby ułatwić start w świecie publikacji online. Użyte narzędzia: HTML, CSS, generowane grafiki AI. Projekt podzieliłem na sekcje platformowe, aby ułatwić nawigację oraz szybkie znalezienie potrzebnych informacji.</p>
+    </section>
+
+    <footer>
+        &copy; 2025 Poradnik Social Media
+    </footer>
+</body>
+</html>
